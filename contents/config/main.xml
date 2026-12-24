@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0">
+  <kcfgfile name=""/>
+  <group name="General">
+    <entry name="title" type="String"><default></default></entry>
+    <entry name="automaticCores" type="Bool"><default>true</default></entry>
+    <entry name="graphSensors" type="String"><default>[]</default></entry>
+    <entry name="extraSensors" type="String"><default>["os/kernel/prettyName","os/plasma/plasmaVersion","os/plasma/windowsystem","cpu/all/averageTemperature","cpu/all/maximumTemperature","lmsensors/acpi_fan-isa-0000/fan1"]</default></entry>
+    <entry name="showFrequency" type="Bool"><default>false</default></entry>
+    <entry name="showCoreTemperature" type="Bool"><default>false</default></entry>
+    <entry name="showHistory" type="Bool"><default>false</default></entry>
+    <entry name="updateSeconds" type="Int"><default>2</default></entry>
+  </group>
+</kcfg>
