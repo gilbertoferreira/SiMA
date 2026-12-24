@@ -1,0 +1,15 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Id": "io.github.gilbertoferreira.simplemonitoradvanced",
+    "Name": "SiMA (Simple Monitor Advanced)",
+    "Name[pt_BR]": "SiMA (Simple Monitor Advanced)",
+    "Description": "Configurable native Plasma sensor monitor with per-core graphs and additional metrics.",
+    "Description[pt_BR]": "Monitor configurável de sensores nativos do Plasma, com gráficos por núcleo e métricas adicionais.",
+    "Icon": "utilities-system-monitor",
+    "Category": "System Information",
+    "Version": "0.1.2",
+    "License": "GPL-3.0-or-later"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}
